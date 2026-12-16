@@ -40,7 +40,7 @@
 Нужен только Android Studio (или Android SDK + Gradle 8.7):
 
 ```bash
-git clone https://github.com/<ваш-логин>/snake-mini.git
+git clone https://github.com/nekom113/snake-mini.git
 cd snake-mini
 # открыть проект в Android Studio и собрать:
 # Build → Build Bundle(s)/APK(s) → Build APK(s)
